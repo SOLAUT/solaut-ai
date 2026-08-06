@@ -1,5 +1,5 @@
 
-# Hi there! 👋 I'm Auta Nuhu
+# Hi there! 👋 I'm AUTA Nuhu
 
 🚀 **Founder | AI Engineer | Tech Entrepreneur**
 
