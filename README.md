@@ -1,64 +1,108 @@
+# 👋 Hi, I'm AUTA Nuhu
 
-# Hi there! 👋 I'm AUTA Nuhu
+### 🤖 AI Engineer & Founder | AI Agents • Automation • Open Source
 
-🚀 **Founder | AI Engineer | Tech Entrepreneur**
+I build practical **AI agents, automation systems, and software tools for African businesses.**
 
-Welcome to my GitHub! I'm building technology solutions that connect African innovation with global markets.
-
----
-
-## 🎯 About Me
-
-I'm a technology entrepreneur leading three ventures spanning AI, tech services, and agriculture. My focus is on building intelligent, scalable solutions and driving digital transformation across industries.
-
-**Current Focus:**
-- 🤖 Artificial Intelligence & Automation
-- 💼 Multi-Venture Entrepreneurship
-- 🌍 Global Partnerships & Collaboration
-- 🌾 AgriTech Innovation
+🇳🇬 Building from Nigeria.  
+🌍 Building for the world.
 
 ---
 
-## 💼 My Companies
+## 🚀 What I'm Building
 
-| Company | Focus | Role |
-|---------|-------|------|
-| **AUTEXZ AI** | AI Solutions & Automation | Founder |
-| **SABICORE TECH** | Technology Services | Founder |
-| **AUTEXZ POULTRY FARM** | AgriTech Innovation | Founder |
+My current work focuses on turning real-world business problems into practical software.
 
----
+### 🤖 AI Agents
+Intelligent assistants that can understand customers, answer questions, and automate business workflows.
 
-## 🛠 Tech Stack
+### ⚙️ Business Automation
+Tools that help SMEs automate repetitive tasks, customer service, operations, and sales workflows.
 
-**Languages:** Python, JavaScript, SQL  
-**AI/ML:** TensorFlow, PyTorch, Scikit-learn  
-**Cloud:** AWS, Google Cloud  
-**Tools:** Git, Docker, CI/CD  
+### 🌍 African Technology
+Building technology around the realities and opportunities of African businesses.
 
----
-
-## 📊 GitHub Stats
-
-
-
-![Auta's GitHub Stats](https://github-readme-stats.vercel.app/api?username=autanuhu&theme=nord&show_icons=true&count_private=true)
-
-
+### 🔓 Open Source
+Sharing projects, experiments, and tools so other developers can learn, use, and contribute.
 
 ---
 
-## 🤝 Let's Connect & Collaborate
+## 🔥 Featured Projects
 
-I'm actively seeking:
-- **Strategic Partnerships** with global tech companies
-- **Collaborations** on AI, automation & AgriTech projects
-- **Investment Discussions** for scaling my ventures internationally
+### 🚀 SME Pulse
+A business-focused technology project designed around practical SME workflows.
 
-### Get in Touch:
-- 💼 **LinkedIn:** [linkedin.com/in/autanuhu](https://www.linkedin.com/in/autanuhu)
-- 🌍 **Location:** Abuja, Nigeria — Open to Global Opportunities
+**Focus:** Business Intelligence • Automation • SMEs
 
 ---
 
-**Open to Business** | **Innovation First** | **Partnership Ready**
+### 🤖 WhatsApp Claude Bot
+An AI-powered WhatsApp automation project exploring intelligent customer interactions.
+
+**Focus:** AI Agents • WhatsApp • Automation
+
+---
+
+### 🐔 AUTEXZ AI Demo
+AI customer-service automation built around a real African business use case.
+
+**Focus:** AI Customer Service • Business Automation • AgriTech
+
+---
+
+### ⚙️ Instrumentation Monitor
+Python-based instrumentation monitoring with alarm limits, signal filtering, and sensor support.
+
+**Focus:** Python • Monitoring • Engineering
+
+---
+
+## 🧠 Areas I'm Exploring
+
+- Artificial Intelligence
+- AI Agents
+- LLM Applications
+- Business Automation
+- SaaS
+- APIs
+- Python
+- JavaScript
+- AgriTech
+- Open Source
+
+---
+
+## 🇳🇬 Why I'm Building
+
+Africa has millions of businesses solving important problems with limited technology.
+
+I believe AI can change that.
+
+My goal is to build **simple, useful, and scalable technology that helps African businesses operate better.**
+
+> **Build useful technology. Share the journey. Help others build.**
+
+---
+
+## 🤝 Let's Build Together
+
+I'm open to collaborating with:
+
+- AI engineers
+- Software developers
+- Open-source contributors
+- Founders
+- Researchers
+- African technology builders
+
+If you're building something interesting, let's connect.
+
+### 📫 Connect
+
+💼 [LinkedIn](https://www.linkedin.com/in/autanuhu)
+
+🐙 [GitHub](https://github.com/autanuhu)
+
+---
+
+### 🚀 Building from Africa. Building for the world.
