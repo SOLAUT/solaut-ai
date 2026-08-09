@@ -1,108 +1,83 @@
 # 👋 Hi, I'm AUTA Nuhu
 
-### 🤖 AI Engineer & Founder | AI Agents • Automation • Open Source
+### AI Engineer & Founder | AI Agents • Automation • Open Source
 
-I build practical **AI agents, automation systems, and software tools for African businesses.**
+I build practical AI agents, automation systems, and software tools designed to help African businesses work smarter, serve customers faster, and scale.
 
-🇳🇬 Building from Nigeria.  
-🌍 Building for the world.
+🇳🇬 Building from Nigeria  
+🌍 Building for global markets
 
----
 
 ## 🚀 What I'm Building
 
-My current work focuses on turning real-world business problems into practical software.
+### 🤖 AUTEXZ AI
+AI-powered SaaS products and intelligent customer-service systems for SMEs.
 
-### 🤖 AI Agents
-Intelligent assistants that can understand customers, answer questions, and automate business workflows.
+### ⚡ AUTEXZ Agent
+AI employees and business automation systems designed to handle real business tasks.
 
-### ⚙️ Business Automation
-Tools that help SMEs automate repetitive tasks, customer service, operations, and sales workflows.
+### 📊 SME Pulse
+An AI-powered early-warning intelligence platform helping African SMEs detect business risks, monitor key signals, and make smarter decisions.
 
-### 🌍 African Technology
-Building technology around the realities and opportunities of African businesses.
+### 🐔 AUTEXZ Poultry Farm
+Applying technology and AI automation to modern agricultural business operations.
 
-### 🔓 Open Source
-Sharing projects, experiments, and tools so other developers can learn, use, and contribute.
 
----
+## 🛠️ Technical Focus
 
-## 🔥 Featured Projects
-
-### 🚀 SME Pulse
-A business-focused technology project designed around practical SME workflows.
-
-**Focus:** Business Intelligence • Automation • SMEs
-
----
-
-### 🤖 WhatsApp Claude Bot
-An AI-powered WhatsApp automation project exploring intelligent customer interactions.
-
-**Focus:** AI Agents • WhatsApp • Automation
-
----
-
-### 🐔 AUTEXZ AI Demo
-AI customer-service automation built around a real African business use case.
-
-**Focus:** AI Customer Service • Business Automation • AgriTech
-
----
-
-### ⚙️ Instrumentation Monitor
-Python-based instrumentation monitoring with alarm limits, signal filtering, and sensor support.
-
-**Focus:** Python • Monitoring • Engineering
-
----
-
-## 🧠 Areas I'm Exploring
-
-- Artificial Intelligence
-- AI Agents
-- LLM Applications
-- Business Automation
-- SaaS
-- APIs
+- Artificial Intelligence & AI Agents
+- Business Process Automation
+- SaaS Product Development
 - Python
 - JavaScript
-- AgriTech
-- Open Source
+- APIs & Integrations
+- Customer Service Automation
+- Business Intelligence
+- IoT & Instrumentation
+- Electrical Engineering
 
----
 
-## 🇳🇬 Why I'm Building
+## 🧠 Engineering Background
 
-Africa has millions of businesses solving important problems with limited technology.
+**Electrical Engineer** with a passion for combining engineering, software, and artificial intelligence to solve real-world problems.
 
-I believe AI can change that.
+I enjoy turning ideas into practical systems — from intelligent agents and automation platforms to engineering monitoring tools.
 
-My goal is to build **simple, useful, and scalable technology that helps African businesses operate better.**
 
-> **Build useful technology. Share the journey. Help others build.**
+## 🏢 Companies & Projects
 
----
+**AUTEXZ AI** — AI-powered business solutions  
+**SABICORE TECH** — Technology, automation & digital solutions  
+**AUTEXZ POULTRY FARM** — Technology-driven agribusiness
 
-## 🤝 Let's Build Together
 
-I'm open to collaborating with:
+## 📌 Featured Projects
 
-- AI engineers
-- Software developers
-- Open-source contributors
-- Founders
-- Researchers
-- African technology builders
+🔹 **AUTEXZ AI** — AI-powered SaaS for African SMEs  
+🔹 **AUTEXZ Agent** — AI employee & business automation platform  
+🔹 **SME Pulse** — AI business early-warning intelligence  
+🔹 **AUTEXZ AI Demo** — AI customer-service assistant  
+🔹 **Instrumentation Monitor** — Python instrumentation monitoring system
 
-If you're building something interesting, let's connect.
 
-### 📫 Connect
+## 🌱 Mission
 
-💼 [LinkedIn](https://www.linkedin.com/in/autanuhu)
+> Build intelligent technology that solves real problems, creates opportunities, and helps African businesses compete in a global digital economy.
 
-🐙 [GitHub](https://github.com/autanuhu)
 
----
+## 🤝 Let's Build
 
-### 🚀 Building from Africa. Building for the world.
+I'm interested in:
+
+- AI & automation collaborations
+- Open-source projects
+- SaaS development
+- Engineering & technology innovation
+- Business automation
+- Partnerships and opportunities
+
+
+### 🇳🇬 Built in Africa. 🌍 Built for the world.
+
+**AUTA Nuhu**  
+AI Engineer • Founder • Builder
